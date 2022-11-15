@@ -24,8 +24,6 @@ for k,v in decision.items():
     print(f"From {k} to {v}\n")
     l.append((k,v))
 
- """ plotting the graph """ 
-plot_net(l)
 
 def send_emails():
     """ sending the emails """ 
@@ -35,4 +33,12 @@ def send_emails():
         send_email(adress_book[sender], "BABBO NATALE SEGRETO", text)
         print(f"Sent the email to {sender}, {adress_book[sender]}")
         
+ """ send the emails """       
 #send_emails() 
+
+ """ plotting the graph """ 
+#plot_net(l)
+
+
+""" visualize distribution longest ring """
+#get_distribution()
