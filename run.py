@@ -27,9 +27,12 @@ for k,v in decision.items():
  """ plotting the graph """ 
 plot_net(l)
 
-""" sending the emails """ 
-for sender, receiver in decision.items():
-    sleep(5)
-    text = write_message(sender, receiver, padd = 70)
-    send_email(adress_book[sender], "BABBO NATALE SEGRETO", text)
-    print(f"Sent the email to {sender}, {adress_book[sender]}")
+def send_emails():
+    """ sending the emails """ 
+    for sender, receiver in decision.items():
+        sleep(5)
+        text = write_message(sender, receiver, padd = 70)
+        send_email(adress_book[sender], "BABBO NATALE SEGRETO", text)
+        print(f"Sent the email to {sender}, {adress_book[sender]}")
+        
+#send_emails() 
