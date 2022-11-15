@@ -12,8 +12,8 @@ import scipy
 
 def send_email(to, subject, message):
 
-    email_address = "giova.lacagnina22@gmail.com"
-    email_password = "dpsgfcmfpakwgejn"
+    email_address = "YOUR EMAIL"
+    email_password = "GMAIL APP PASSWORD"
 
     # create email
     msg = EmailMessage()
