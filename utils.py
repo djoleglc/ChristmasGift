@@ -82,3 +82,32 @@ def plot_net(l):
 
     nx.draw_networkx(G, arrows=True, **options)
     plt.show()
+
+    
+    
+    def get_longest(decision):
+    values = []
+    for name in decision.keys():
+        c = 0
+        n = name
+        while True:
+            c  += 1
+            val = decision[n]
+            n = val
+            if n == name:
+                break 
+        values.append(c)
+    
+    return np.max(values)        
+            
+def get_distribution(n = 1000):
+    dist = []
+    for j in range(n):
+        seed = np.random.randint(0, 99999)
+        decision = decide_name(name, seed)
+        dist.append(get_longest(decision))
+
+    plt.hist(dist, 20)
+    plt.title("Distribution largest ring")
+    plt.show()
+
